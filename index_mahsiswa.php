@@ -50,7 +50,7 @@ require 'koneksi.php';
 
 <!-- gambar -->
  <div class="gambar">
-    <img src="pnp.PNG" alt="">
+    <img src="pnp.png" alt="">
   </div>
 
 
