@@ -1,0 +1,36 @@
+body {
+
+    min-height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.login {
+    text-align: center;
+    background-color: rgb(199, 115, 30);
+    width: 100%;
+    max-width: 300px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+
+form {
+    width: 100%;
+    text-align: center;
+}
+
+form input[type="text"],
+form input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.login a {
+    text-decoration: none;
+    color: aliceblue;
+}
