@@ -22,8 +22,9 @@ if(isset($_POST['submit'])) {
     $tipe_foto = strtolower(pathinfo($nama_foto, PATHINFO_EXTENSION));
      $size_foto = $_FILES['foto']['size'];
   
-    if($tipe_foto == 'jpg' || $tipe_foto == 'png' || $tipe_foto == 'jpeg' &&
-     $size_foto <= 5242880){
+    if($tipe_foto == 'jpg' && $size_foto <= 5242880
+    || $tipe_foto == 'png' && $size_foto <= 5242880
+    || $tipe_foto == 'jpeg' && $size_foto <= 5242880){
     $upload_foto = move_uploaded_file(
         $_FILES['foto']['tmp_name'],
         $target_foto
