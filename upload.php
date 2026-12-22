@@ -57,7 +57,7 @@ if(isset($_POST['submit'])) {
         if(mysqli_query($koneksi , $sql)){
             echo "<script>
             alert('data berhasil di upload');
-            window.location.href = tabelmahasiswa.php;
+            window.location.href = 'tabelmahasiswa.php';
             </script>";
         }else {
             echo 'data tidak tersimpan';
