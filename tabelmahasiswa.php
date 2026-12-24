@@ -58,7 +58,7 @@ require 'auth.php';
         echo "<td><a href='uploads/" . rawurlencode($row['file']) . "' target='_blank'>Preview</a></td>";
         echo "<td>" .$row['status']. "</td>";
         echo "<td class='aksi'>
-        <a href='update.php'>Update</a>
+        <a href='update.php ?id = ". (int)$row['id'] ."'>Update</a>
         <a href='hapus.php'>Hapus</a>
       </td>"; 
         echo "</tr>";
