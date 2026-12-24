@@ -1,0 +1,140 @@
+body {
+    background-color: rgba(255, 255, 255, 0.895);
+    min-height: 100vh;
+    display: flex;
+    
+    margin: 0;
+    background-color: rgba(255, 255, 255, 0.895);
+}
+
+.navbar {
+    background-color: rgb(229, 203, 203);
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    text-align: center;
+}
+
+.tampilan {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif margin-top: 20px;
+}
+
+.tampilan_awal {
+    width: calc(100% - 32px);
+    max-width: 900px;
+    margin: 15px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.h3 {
+    color: rgb(0, 0, 0);
+}
+
+.link {
+    padding: 10px;
+    size: 20px;
+}
+
+.tampilan_awal svg {
+    height: 40px;
+    width: 40px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.tampilan_awal h3 {
+    max-width: 500px;
+    margin: 10px auto;
+    text-align: center;
+    font-style: initial;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.tampilan_awal p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.tombol {
+    width: fit-content;
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 12px 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.tombol svg {
+    vertical-align: middle;
+    margin-left: 6px;
+}
+
+.gambar {
+    background-color: rgb(206, 100, 30);
+    border-radius: 15px;
+    width: 120px;
+    max-width: calc(100% - 32px);
+    margin: 10px auto 20px;
+    padding: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+img {
+    width: 90px;
+    height: 100px;
+    align-items: center;
+    text-align: center;
+}
+
+
+.bawah footer {
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: rgb(19, 19, 19);
+    margin-bottom: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.bawah {
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.sosial a {
+    text-decoration: none;
+    margin-top: 5px;
+    margin-left: 5px;
+    margin right: 5px;
+    text-align: center;
+
+}
+.logout{
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 30px;
+}
+.logout a{
+    color: aliceblue;
+    padding: 5px;
+    text-decoration: none;
+    background-color: rgb(202, 155, 93);
+    border-radius: 15px;
+}
+
+
+
