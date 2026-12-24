@@ -32,8 +32,6 @@ if(isset($_POST['submit'])) {
     }else {
        $upload_foto = false;
     }
-
-
     if($tipe_file == 'pdf' && $size_file <= 5242880){
     $upload_file = move_uploaded_file(
         $_FILES['file']['tmp_name'],
@@ -43,29 +41,37 @@ if(isset($_POST['submit'])) {
         $upload_file = false ;
     }
 
+
+
+
+
+
     if($upload_file && $upload_foto){
         $sql = "INSERT INTO mahasiswa
         (no_bp,nama,jurusan,prodi,foto,file)
-        VALUES  (
-                    '$no_bp',
-                    '$nama',
-                    '$jurusan',
-                    '$prodi',
-                    '$nama_foto',
-                    '$nama_file'
-                )";
+        VALUES  ( ?,?,?,?,?,?)";
 
-        if(mysqli_query($koneksi , $sql)){
-            echo "<script>
-            alert('data berhasil di upload');
-            window.location.href = 'tabelmahasiswa.php';
-            </script>";
-        }else {
-            echo 'data tidak tersimpan';
-        }
-    } else {
-        echo 'maaf ,terjadi kesalahn saat upload';
-    }
+            $stmt = mysqli_prepare($koneksi , $sql);
+
+            mysqli_stmt_bind_param(
+                $stmt,
+                'isssss',
+                $no_bp,
+                $nama,
+                $jurusan,
+                $prodi,
+                $nama_foto,
+                $nama_file
+            );
+
+            if(!mysqli_stmt_execute($stmt)){
+                exit('Data tidak tersimpan: ' . mysqli_stmt_error($stmt));
+            }
+            header('Location: tabelmahasiswa.php');
+    exit;
+
+
+    } 
  
 }
 
