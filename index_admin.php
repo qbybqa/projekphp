@@ -61,7 +61,7 @@ require 'koneksi.php';
    <div class="tampilan_awal">
         <h3>Selamat datang</h3>
         <p>silahkan cek berkas yang terkirim</p>
-        <a class="link" href="tableadmin.php" class="btn btn-primary">   
+        <a class="link" href="tabeladmin.php" class="btn btn-primary">   
     <div class="tombol">
           <button type="button" class="btn btn-primary">lihat berkas</button>
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-database-fill-up" viewBox="0 0 16 16">
