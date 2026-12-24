@@ -1,0 +1,76 @@
+table {
+    background-color: rgb(229, 213, 184);
+    padding: 10px;
+    border-radius: 15px; 
+    text-align: center; 
+    margin-top: 50px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+   
+   
+
+}
+.table{
+    display: flex;
+   
+      align-items: center;
+        align-content: center;
+}
+
+body {
+    text-align: center;
+  
+}
+
+h3 {
+    margin-top: 50px;
+}
+
+
+
+table th {
+    background-color: rgb(210, 197, 197);
+    padding: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+    
+
+}
+
+.kembali {
+    position: absolute;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+
+}
+
+.kembali svg {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin-left: 30px;
+    width: 30px;
+    height: 30px;
+}
+
+a{
+    text-decoration: none;
+    background-color: beige;
+    border-radius: 15px;
+}
+
+tabel td {
+    padding: 8px 12px;
+    border: 1px solid #999;
+    white-space: nowrap;
+}
+
+.aksi {
+    white-space: nowrap;
+}
+
+.aksi a + a {
+    margin-left: 8px;
+}
