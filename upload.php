@@ -43,9 +43,6 @@ if(isset($_POST['submit'])) {
 
 
 
-
-
-
     if($upload_file && $upload_foto){
         $sql = "INSERT INTO mahasiswa
         (no_bp,nama,jurusan,prodi,foto,file)

@@ -56,13 +56,13 @@ require 'koneksi.php';
 
 <!-- tampilan awal -->
 <div class ="tampilan">
-        <h2>SISTEM PENGUMPULAN BERKAS</h2>
+        <h2>SISTEM PENGUMPULAN BERKAS MAGANG</h2>
 </div>
 
    <!-- sapaan kepada user -->
 
    <div class="tampilan_awal">
-        <h3>Selamat datang di sistem pengumpulan berkas bagi mahasiswa</h3>
+        <h3>Selamat datang di sistem pengumpulan berkas magang bagi mahasiswa</h3>
         <p>silahkan upload berkas anda pada menu upload berkas</p>
         <a class="link" href="uploadform.php" class="btn btn-primary">   
     <div class="tombol">
