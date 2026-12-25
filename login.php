@@ -6,13 +6,15 @@ if($_SERVER['REQUEST_METHOD'] == 'POST'){
     $username = $_POST['username'];
     $password =$_POST['password'];
 
-    if($username == '' && $password == ''){
+    if($username == '' || $password == ''){
         echo '<script>alert("Username dan password wajib diisi");</script>';
     
     }else {
        $stmt = mysqli_prepare($koneksi, "SELECT * FROM akun WHERE username = ?");
-        mysqli_stmt_execute($stmt, [$username]);
-        $user = mysqli_fetch_assoc(mysqli_stmt_get_result($stmt));
+       mysqli_stmt_bind_param($stmt, "s", $username);
+        mysqli_stmt_execute($stmt);
+        $result = mysqli_stmt_get_result($stmt);
+        $user = mysqli_fetch_assoc($result);
         if($user && $password === $user['password']){
             session_regenerate_id(true);
             $_SESSION['login'] = true;
